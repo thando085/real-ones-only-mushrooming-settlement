@@ -1,5 +1,4 @@
-<img width="1000" height="667" alt="jpeg - Copy" src="https://github.com/user-attachments/assets/0c66d956-7c25-4da1-a7e8-c79992e8a1e3" />
-<img width="1000" height="667" alt="jpeg - Copy" src="https://github.com/user-attachments/assets/4806b0bd-e03a-457e-b2d1-f080e8d4ec98" />
+
 <img width="1000" height="667" alt="jpeg - Copy - Copy" src="https://github.com/user-attachments/assets/37ebc5ff-8a3a-425a-8076-113e096c0a03" />
 # real-ones-only-mushrooming-settlement
 mushrooming informal settlements
